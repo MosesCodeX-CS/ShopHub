@@ -1,0 +1,44 @@
+# Configuration files with sensitive data
+config/config.php
+
+# Log files
+*.log
+logs/*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup
+*.sql.gz
+
+# Vendor directories
+vendor/
+node_modules/
+
+# Upload directories
+uploads/
+images/products/
+
+# Cache
+cache/
+tmp/
